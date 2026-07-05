@@ -1,0 +1,65 @@
+/* Some styling */
+
+body {
+    background-color: rgb(66, 122, 186);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding-bottom: 100px;
+}
+
+h2 {
+    background-color: rgb(32, 214, 214);
+    border: 4px solid rgb(15, 123, 123);
+    font-family: "Times New Roman", Times, serif;
+    font-size: 40px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.tittel {
+    background-color: rgb(166, 174, 225);
+    font-size: 100px;
+    display: flex;
+    justify-content: center;
+    width: 400px;
+    margin-top: 10px;
+    border: 4px solid rgb(0, 0, 0);
+}
+
+.input {
+    font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+    font-size: 44px;
+}
+
+#Destroy {
+    font-size: 15px;
+    background-color: aquamarine;
+    margin-bottom: 20px;
+    font-size: 40px;
+    border: 7px solid black;
+    border-radius: 40px;
+    transition: text-shadow 0.3s ease;;
+}
+
+#Destroy:hover {
+  text-shadow: 2px 2px 5px rgba(141, 0, 0, 0.5); 
+}
+
+
+
+#sortererKnapp {
+    font-size: 35px;
+    border: 5px solid black;
+    background-color: aquamarine;
+    border-radius: 40px;
+    transition: text-shadow 0.3s ease;;
+}
+#sortererKnapp:hover {
+  text-shadow: 2px 2px 5px rgba(141, 0, 0, 0.5); 
+}
+
+#favoriteCount {
+    font-size: xx-large;
+}
